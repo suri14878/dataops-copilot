@@ -1,0 +1,15 @@
+dataset: orders
+primary_key: order_id
+schema:
+  order_id: int
+  user_id: int
+  order_ts: timestamp
+  amount: float
+  status: str
+constraints:
+  not_null: [order_id, user_id, order_ts, amount, status]
+  allowed_values:
+    status: ["PLACED", "SHIPPED", "CANCELLED"]
+  min_value:
+    amount: 0.0
+  freshness_hours: 168

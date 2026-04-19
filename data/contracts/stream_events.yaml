@@ -1,0 +1,14 @@
+dataset: stream_events
+primary_key: event_id
+schema:
+  event_id: str
+  order_id: int
+  event_ts: timestamp
+  event_type: str
+  status: str
+constraints:
+  not_null: [event_id, order_id, event_ts, event_type, status]
+  allowed_values:
+    event_type: ["ORDER_PLACED", "ORDER_SHIPPED", "ORDER_CANCELLED"]
+    status: ["PLACED", "SHIPPED", "CANCELLED"]
+  freshness_hours: 48

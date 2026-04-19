@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/
+*.egg-info/
+/.tmp_dagster_home_*/
+data/bronze/
+data/landing/
+data/silver/
+data/gold/
+data/logs/
+data/metrics/
+data/rag_store/
+duckdb/
